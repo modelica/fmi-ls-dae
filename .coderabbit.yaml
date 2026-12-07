@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# Minimal CodeRabbit setup: one automatic review when a PR is opened,
+# inline review comments only, no summaries or extras.
+# Re-review after new pushes with "@coderabbitai review".
+language: en-US
+
+reviews:
+  profile: chill            # fewer nitpicks
+  commit_status: false      # no "CodeRabbit" commit status on PRs
+  review_progress: false    # no "CodeRabbit" check run
+
+  # Review automatically when a PR is opened; don't re-review on every push
+  auto_review:
+    enabled: true
+    auto_incremental_review: false
+
+  # No summaries or walkthrough extras
+  high_level_summary: false
+  high_level_summary_in_walkthrough: false
+  changed_files_summary: false
+  sequence_diagrams: false
+  estimate_code_review_effort: false
+  assess_linked_issues: false
+  related_issues: false
+  related_prs: false
+  suggested_labels: false
+  suggested_reviewers: false
+  collapse_walkthrough: true
+  poem: false
+  in_progress_fortune: false
+  review_status: false
+  review_info: false
+
+  pre_merge_checks:
+    docstrings:
+      mode: "off"
+    title:
+      mode: "off"
+    description:
+      mode: "off"
+    issue_assessment:
+      mode: "off"
+
+  finishing_touches:
+    docstrings:
+      enabled: false
+    unit_tests:
+      enabled: false
+    autofix:
+      enabled: false
+    fix_ci:
+      enabled: false
+    resolve_merge_conflict:
+      enabled: false
+
+chat:
+  auto_reply: false         # only answer when mentioned with @coderabbitai
+  art: false
